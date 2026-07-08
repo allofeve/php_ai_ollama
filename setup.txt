@@ -1,0 +1,2 @@
+ollama pull phi3:mini
+ollama run phi3:mini
